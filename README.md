@@ -5,9 +5,11 @@ An Expo config plugin that copies `adi-registration.properties` into the native 
 
 ---
 
-## The Problem
+## When to use this plugin
 
-Google Play Console requires a signed APK containing `adi-registration.properties` in the **native Android assets directory**. Expo's JavaScript asset bundling does not place files there automatically — this plugin does it for you.
+Check your app's registration status on the **Android developer verification** page in Play Console first. Eligible apps using Play App Signing can be registered automatically. If your app is already registered, skip this plugin. [Google's Android developer verification FAQ](https://developer.android.com/developer-verification/guides/faq?hl=en#package-name)
+
+Use this plugin only if Play Console asks for a signed APK containing `adi-registration.properties`. The plugin puts the file in the **native Android assets directory**, where Play Console expects it.
 
 ---
 
